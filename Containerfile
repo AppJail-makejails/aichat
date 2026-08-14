@@ -14,7 +14,7 @@ LABEL org.opencontainers.image.title="AIChat" \
 RUN set -xe; \
     \
     pkg update; \
-    pkg install -U aichat; \
+    pkg install aichat; \
     \
     if [ -z "${NO_PKGCLEAN}" ]; then \
         pkg clean -a; \
